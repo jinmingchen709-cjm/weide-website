@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>工艺大全｜伟德纺织 WW TEXTILE</title>
-<meta name="description" content="伟德纺织工艺大全：防水、过胶、贴膜、复合、三防与后整等面料加工工艺一览。">
+<meta name="description" content="伟德纺织工艺大全：用一场雨讲清楚防水、过胶、贴膜、三合一复合、三防与后整，每道工艺解决什么问题。">
 <meta name="theme-color" content="#f2ede6">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
@@ -32,10 +32,113 @@
         <h1 class="h2">工艺<em>大全</em></h1>
         <p class="cat-head__count" id="craft-count"></p>
       </div>
-      <p class="craft-head__sub">伟德纺织可提供的面料加工工艺一览，各项工艺的详细说明陆续补充。</p>
+      <p class="craft-head__sub">一块单染的素色布，过了工艺，才变成能挡雨、防风、不钻绒的功能面料。下面用一场雨，把每道工艺的作用讲清楚。</p>
     </div>
-    <ol class="craft-list" id="craft-list"></ol>
-    <noscript><p>请开启浏览器 JavaScript 以查看工艺列表。</p></noscript>
+  </div>
+
+  <section class="rain" id="rain" aria-labelledby="rain-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <p class="eyebrow">下雨演示</p>
+          <h2 class="h2" id="rain-h">同一块布，下雨时<em>差在哪</em></h2>
+        </div>
+        <p class="sec__sub">图里是布的截面，圆点是一根根纱线。上面在下雨，下面是身体散出的汗汽。依次点选工艺，看雨水和汗汽怎么走。</p>
+      </div>
+      <div class="chips" id="rain-tabs" role="group" aria-label="选择工艺"></div>
+      <div class="rain__grid">
+        <div class="rain__stagebox">
+          <div class="rain__view">
+            <span class="rain__tag rain__tag--out">外面 · 雨水</span>
+            <span class="rain__tag rain__tag--in">里面 · 身体的汗汽</span>
+            <div id="rain-stage" data-scene="raw"></div>
+          </div>
+          <ul class="rain__legend" id="rain-legend" aria-label="图例：当前用到的层">
+            <li data-layer="face"><i class="k-face"></i>面布（单染）</li>
+            <li data-layer="dwr"><i class="k-dwr"></i>防泼水整理</li>
+            <li data-layer="coat"><i class="k-coat"></i>胶层</li>
+            <li data-layer="film"><i class="k-film"></i>防水膜</li>
+            <li data-layer="backer"><i class="k-backer"></i>底布</li>
+          </ul>
+        </div>
+        <div class="rain__side">
+          <div id="rain-panel" aria-live="polite"></div>
+          <button class="btn btn--ghost" id="rain-next" type="button">下一道工艺 <span>→</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="list" aria-labelledby="list-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <p class="eyebrow">工艺清单</p>
+          <h2 class="h2" id="list-h">七类工艺，<em>各管什么</em></h2>
+        </div>
+        <p class="sec__sub">每一类先说为什么要做，再说细分做法之间怎么选。</p>
+      </div>
+      <ol class="craft-list" id="craft-list"></ol>
+      <noscript><p>请开启浏览器 JavaScript 以查看工艺列表。</p></noscript>
+    </div>
+  </section>
+
+  <section class="sec why" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <p class="eyebrow">为什么要做</p>
+          <h2 class="h2" id="why-h">户外品牌为什么<em>都这样做</em></h2>
+        </div>
+        <p class="sec__sub">冲锋衣、羽绒服的面料要求，归根到底是三件事。</p>
+      </div>
+      <ol class="why__grid">
+        <li class="why__card reveal">
+          <i>01</i>
+          <h3>面布一湿，衣服就不透气</h3>
+          <p>面布吸饱水以后，里面的膜照样挡得住雨，但汗汽被这层水堵住排不出去，在衣服里结成水，穿的人会以为衣服漏了。所以户外品牌一定给面布做防泼水，并且按沾水等级验收。</p>
+          <p class="why__to"><span>对应工艺</span>防水、防水4级、三防</p>
+        </li>
+        <li class="why__card reveal">
+          <i>02</i>
+          <h3>防泼水挡不住大雨</h3>
+          <p>防泼水只是让水珠滚走。雨下久了，或者被肩带、背包压住，水会被压进纱线里。真正把水挡在外面的，是面布背后的那张膜或那层胶。</p>
+          <p class="why__to"><span>对应工艺</span>贴膜、过胶</p>
+        </li>
+        <li class="why__card reveal">
+          <i>03</i>
+          <h3>膜要被保护起来</h3>
+          <p>膜很薄，怕摩擦，也怕汗水和皮脂。所以衣服里面要么另外挂一层里布，要么把底布直接和膜复合在一起。后一种更轻、更耐穿，是硬壳冲锋衣的主流做法。</p>
+          <p class="why__to"><span>对应工艺</span>复合（三合一）、OPP亲肤膜</p>
+        </li>
+      </ol>
+
+      <h3 class="lyr__h">行业里说的两层、两层半、三层，对应哪种工艺</h3>
+      <ol class="lyr">
+        <li class="reveal">
+          <div class="lyr__fig" data-fig="x film:white beads:water"></div>
+          <h4>两层<small>2L</small></h4>
+          <p>面布背后贴一张膜。成衣里面另外挂一层里布，保护这张膜。</p>
+          <p class="why__to"><span>对应工艺</span>贴透明膜、贴白膜</p>
+        </li>
+        <li class="reveal">
+          <div class="lyr__fig" data-fig="x film:skin beads:water"></div>
+          <h4>两层半<small>2.5L</small></h4>
+          <p>面布背后贴膜，膜面本身可以直接贴身，不挂里布，三种里最轻薄。</p>
+          <p class="why__to"><span>对应工艺</span>OPP亲肤膜（思路相近）</p>
+        </li>
+        <li class="reveal">
+          <div class="lyr__fig" data-fig="x film:white backer:tricot beads:water"></div>
+          <h4>三层<small>3L</small></h4>
+          <p>面布、膜、底布压成一张布，膜被夹在中间，三种里最耐穿。</p>
+          <p class="why__to"><span>对应工艺</span>三合一飘纱、三合一可特、50D针织底</p>
+        </li>
+      </ol>
+      <p class="craft-note">图示只用来说明原理，不代表具体产品的检测数据。防水、透湿等指标以实际检测报告为准。</p>
+    </div>
+  </section>
+
+  <div class="wrap">
     <div class="craft-cta">
       <p>想了解某项工艺，或确认它能否用在指定面料上，欢迎直接来电。</p>
       <div class="craft-cta__btns">
