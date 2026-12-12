@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产品大全｜伟德纺织 WW TEXTILE</title>
+<meta name="description" content="伟德纺织产品大全：按分类浏览或按编号、品名搜索防晒凉感、轻薄羽绒、冲锋衣与质感时装面料。">
+<meta name="theme-color" content="#f2ede6">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="./" aria-label="伟德纺织 首页"><img src="assets/logo.svg" alt="伟德纺织 WW TEXTILE" width="261" height="179"></a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="./#series">面料系列</a>
+      <a href="products.html" aria-current="page">产品大全</a>
+      <a href="./#about">关于伟德</a>
+      <a href="./#contact">联系我们</a>
+    </nav>
+    <button class="burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main class="cat-page">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <h1 class="h2">产品<em>大全</em></h1>
+        <p class="cat-head__count" id="catalog-count" aria-live="polite"></p>
+      </div>
+      <label class="search">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5 18 18" stroke-linecap="round"/></svg>
+        <input id="catalog-search" type="search" placeholder="搜索编号或品名，如 9133 / 防晒" aria-label="搜索产品" autocomplete="off">
+      </label>
+    </div>
+    <div class="cat-body">
+      <nav class="cat-side" id="catalog-side" aria-label="产品分类"></nav>
+      <div class="p-grid" id="catalog-grid"></div>
+    </div>
+    <noscript><p>请开启浏览器 JavaScript 以查看产品列表。</p></noscript>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__in">
+      <div class="footer__brand">
+        <img src="assets/logo.svg" alt="伟德纺织" width="261" height="179">
+        <span>WW TEXTILE</span>
+      </div>
+      <nav class="footer__links" aria-label="页脚导航">
+        <a href="./#series">面料系列</a>
+        <a href="products.html">产品大全</a>
+        <a href="./#about">关于伟德</a>
+        <a href="./#contact">联系我们</a>
+      </nav>
+    </div>
+    <p class="footer__copy"><span>广东省广州市海珠区瑞康路宽大时尚汇 A107-A108 号　·　陈金铭 <a href="tel:15916593133">159 1659 3133</a></span>© 2026 广州市伟德纺织品有限公司</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
