@@ -58,6 +58,33 @@
       h("div", { class: "p-card__body" }, body)
     ]);
   }
+  /* 工艺大全 */
+  var craftList = document.getElementById("craft-list");
+  if (craftList) {
+    var nItems = 0;
+    CRAFTS.forEach(function (c, i) {
+      var body = [];
+      if (c.desc) body.push(h("p", { class: "craft__desc", text: c.desc }));
+      if (c.items.length) {
+        var detailed = c.items.some(function (it) { return it.desc; });
+        body.push(h("ul", { class: "craft__items" + (detailed ? " craft__items--detail" : "") }, c.items.map(function (it) {
+          var kids = [h("b", { text: it.name })];
+          if (it.desc) kids.push(h("span", { text: it.desc }));
+          return h("li", {}, kids);
+        })));
+        nItems += c.items.length;
+      }
+      var row = h("li", { class: "craft reveal" }, [
+        h("span", { class: "craft__no", "aria-hidden": "true", text: ("0" + (i + 1)).slice(-2) }),
+        h("h2", { class: "craft__name", text: c.name }),
+        h("div", { class: "craft__body" }, body)
+      ]);
+      craftList.appendChild(row);
+      reveal(row);
+    });
+    document.getElementById("craft-count").textContent = "共 " + CRAFTS.length + " 类工艺 · " + nItems + " 种细分做法";
+  }
+
   var NEW = PRODUCTS.filter(function (p) { return p.isNew; }).sort(function (x, y) { return x.isNew - y.isNew; });
 
   /* 首页：面料系列 */

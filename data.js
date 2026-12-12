@@ -5,6 +5,34 @@ const CATS = [
   { id: "style", name: "韩系质感", sub: "时尚精品" }
 ];
 
+/* 工艺大全：desc 填写工艺说明，留空则不显示；items 是细分做法，也可以各自填 desc */
+const CRAFTS = [
+  { name: "防水", desc: "", items: [] },
+  { name: "过胶", desc: "", items: [] },
+  { name: "贴膜", desc: "", items: [
+    { name: "透明膜", desc: "" },
+    { name: "白膜", desc: "" },
+    { name: "OPP亲肤膜", desc: "" }
+  ] },
+  { name: "复合", desc: "", items: [
+    { name: "50D针织底", desc: "" },
+    { name: "三合一可特", desc: "" },
+    { name: "三合一飘纱", desc: "" }
+  ] },
+  { name: "防水4级", desc: "", items: [] },
+  { name: "三防", desc: "", items: [
+    { name: "普通三防", desc: "" },
+    { name: "杜邦三防", desc: "" }
+  ] },
+  { name: "后整", desc: "", items: [
+    { name: "PU", desc: "" },
+    { name: "印花", desc: "" },
+    { name: "烧花", desc: "" },
+    { name: "数码印花", desc: "" },
+    { name: "压花", desc: "" }
+  ] }
+];
+
 /* img: images/series/<img>.jpg ； pos: 图片水平对焦位置（%） */
 const SERIES = [
   { img: "01", name: "抗菌系列", desc: "带5A级抗菌、抗静电、原纱防晒、速干等等各种功能融为一体", cat: "sun", pos: 50 },
