@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>印花图案｜伟德纺织 WW TEXTILE</title>
+<meta name="description" content="伟德纺织印花图案选样，仅向合作客户开放，凭密码查看。">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f2ede6">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="./" aria-label="伟德纺织 首页"><img src="assets/logo.svg" alt="伟德纺织 WW TEXTILE" width="261" height="179"></a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="./#series">面料系列</a>
+      <a href="products.html">产品大全</a>
+      <a href="craft.html">工艺大全</a>
+      <a href="prints.html" aria-current="page">印花图案</a>
+      <a href="./#about">关于伟德</a>
+      <a href="./#contact">联系我们</a>
+    </nav>
+    <button class="burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main class="prints-page">
+  <div class="wrap">
+
+    <!-- 密码入口 -->
+    <section class="gate" id="gate" aria-labelledby="gate-h">
+      <svg class="gate__icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.2"/></svg>
+      <h1 class="h2" id="gate-h">印花<em>图案</em></h1>
+      <p class="gate__lead">这一栏是铁牛印花图案的选样册，只向合作客户开放。请输入伟德纺织给您的访问密码。</p>
+      <form class="gate__form" id="gate-form" autocomplete="off">
+        <label class="sr" for="gate-pw">访问密码</label>
+        <input id="gate-pw" type="password" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="访问密码" required>
+        <button class="btn btn--dark" type="submit" id="gate-go">进入</button>
+      </form>
+      <p class="gate__msg" id="gate-msg" role="alert"></p>
+      <p class="gate__help">还没有密码？联系陈金铭 <a href="tel:15916593133">159 1659 3133</a></p>
+    </section>
+
+    <!-- 图案列表（解锁后显示） -->
+    <section class="pr" id="pr" hidden aria-labelledby="pr-h">
+      <div class="cat-head">
+        <div>
+          <h1 class="h2" id="pr-h">印花<em>图案</em></h1>
+          <p class="cat-head__count" id="pr-count"></p>
+        </div>
+        <label class="search">
+          <span class="sr">按编号搜索</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="pr-q" type="search" placeholder="输入编号，例如 X01F16" autocapitalize="characters" autocomplete="off" spellcheck="false">
+        </label>
+      </div>
+      <p class="pr__how">点图案看大图，点右下角的圆圈选中。选好之后，在底部一键复制编号发给我们。图里的裤型只是用来看花型上身的效果，我们供应的是面料。</p>
+      <div class="pr__tools">
+        <div class="chips" id="pr-chips"></div>
+        <button class="pr__lock" type="button" id="pr-lock">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+          锁上这一栏
+        </button>
+      </div>
+      <ul class="pr-grid" id="pr-grid"></ul>
+      <p class="cat-empty" id="pr-empty" hidden></p>
+    </section>
+
+  </div>
+</main>
+
+<!-- 已选条 -->
+<div class="pr-bar" id="pr-bar" hidden>
+  <div class="wrap pr-bar__in">
+    <p class="pr-bar__n" aria-live="polite"><b id="pr-bar-n">0</b> 款已选<span id="pr-bar-tip"></span></p>
+    <div class="pr-bar__act">
+      <button type="button" class="pr-bar__clear" id="pr-clear">清空</button>
+      <button type="button" class="btn btn--solid" id="pr-copy">复制编号</button>
+    </div>
+  </div>
+</div>
+
+<!-- 大图 -->
+<div class="pr-view" id="pr-view" hidden role="dialog" aria-modal="true" aria-label="图案大图">
+  <button type="button" class="pr-view__x" id="pv-close" aria-label="关闭">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+  </button>
+  <button type="button" class="pr-view__nav pr-view__nav--prev" id="pv-prev" aria-label="上一款">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <figure class="pr-view__fig">
+    <div class="pr-view__img"><img id="pv-img" alt=""></div>
+    <figcaption>
+      <div>
+        <b id="pv-code"></b>
+        <span id="pv-pos"></span>
+      </div>
+      <button type="button" class="btn btn--line" id="pv-pick"></button>
+    </figcaption>
+  </figure>
+  <button type="button" class="pr-view__nav pr-view__nav--next" id="pv-next" aria-label="下一款">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__in">
+      <div class="footer__brand">
+        <img src="assets/logo.svg" alt="伟德纺织" width="261" height="179">
+        <span>WW TEXTILE</span>
+      </div>
+      <nav class="footer__links" aria-label="页脚导航">
+        <a href="./#series">面料系列</a>
+        <a href="products.html">产品大全</a>
+        <a href="craft.html">工艺大全</a>
+        <a href="prints.html">印花图案</a>
+        <a href="./#about">关于伟德</a>
+        <a href="./#contact">联系我们</a>
+      </nav>
+    </div>
+    <p class="footer__copy"><span>广东省广州市海珠区瑞康路宽大时尚汇 A107-A108 号　·　陈金铭 <a href="tel:15916593133">159 1659 3133</a></span>© 2026 广州市伟德纺织品有限公司</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+<script src="prints.js"></script>
+</body>
+</html>
